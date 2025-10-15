@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CRM DeepSeek - Sistema de Gestão de Vendas Inteligente
 
-## Getting Started
+Um CRM SaaS moderno com automação inteligente para transformar leads em clientes através de qualificação automática, follow-up inteligente e gestão visual de funil.
 
-First, run the development server:
+## 🚀 Características
+
+- **Qualificação Automática**: Agente SDR com IA para qualificar leads automaticamente
+- **Gestão Visual**: Kanban visual para acompanhar todo o funil de vendas
+- **Agendamento Inteligente**: Integração com Google Calendar e redução de no-shows
+- **Mensageria Integrada**: WhatsApp Business API para comunicação eficiente
+- **Dashboard Analítico**: Métricas e insights em tempo real
+
+## 🛠️ Stack Tecnológica
+
+- **Frontend**: Next.js 15.5.5, React 19.1.0, TypeScript 5
+- **UI Components**: shadcn/ui, Radix UI, TailwindCSS 4
+- **Ícones**: Lucide React
+- **Utilitários**: clsx, tailwind-merge, class-variance-authority
+
+## 📦 Instalação e Desenvolvimento
+
+### Pré-requisitos
+- Node.js 18+
+- npm, yarn ou pnpm
+
+### Instalação
 
 ```bash
+# Clone o repositório
+git clone https://github.com/madeinlowcode/crm-deepseek.git
+cd crm-deepseek
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no seu navegador para ver o resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📋 Scripts Disponíveis
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` - Servidor de desenvolvimento
+- `npm run build` - Build de produção
+- `npm run start` - Servidor de produção
+- `npm run lint` - Executar ESLint
 
-## Learn More
+## 🏗️ Estrutura do Projeto
 
-To learn more about Next.js, take a look at the following resources:
+```
+crm-deepseek/
+├── src/
+│   ├── app/                 # App Router do Next.js
+│   │   ├── dashboard/       # Página do dashboard
+│   │   ├── login/           # Página de login
+│   │   ├── layout.tsx       # Layout principal
+│   │   └── page.tsx         # Página inicial
+│   ├── components/          # Componentes React
+│   │   ├── ui/             # Componentes de UI reutilizáveis
+│   │   ├── app-sidebar.tsx
+│   │   ├── login-form.tsx
+│   │   └── ...
+│   ├── lib/                # Utilitários
+│   │   └── utils.ts
+│   └── hooks/              # Custom hooks
+│       └── use-mobile.ts
+├── docs/                  # Documentação completa
+└── configurações/
+    ├── package.json
+    ├── tsconfig.json
+    ├── next.config.ts
+    ├── components.json
+    └── projeto.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 Documentação
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Consulte a pasta `docs/` para documentação completa:
+- `PRD-MVP.md` - Product Requirements Document
+- `development-plan/` - Planejamento de desenvolvimento
+- `tests/` - Relatórios de testes
 
-## Deploy on Vercel
+## 🚀 Status do Projeto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**MVP em Desenvolvimento** - Sprint 1 Concluída ✅
+- ✅ TASK-001: Setup do projeto Next.js
+- 🔄 TASK-002: Componentes base (em andamento)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contribuição
+
+1. Faça fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
+
+## 📞 Contato
+
+- GitHub: [@madeinlowcode](https://github.com/madeinlowcode)
+- Projeto: [CRM DeepSeek](https://github.com/madeinlowcode/crm-deepseek)
